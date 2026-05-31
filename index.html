@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KONSTANTA</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">KONSTANTA</div>
+
+<div class="nav-right">
+
+<div class="nav-links">
+<a href="#">Головна</a>
+<a href="#jobs">Вакансії</a>
+<a href="#reviews">Відгуки</a>
+<a href="#contact">Контакти</a>
+</div>
+
+<button class="apply-btn" id="applyBtn">
+Заявка
+</button>
+
+<button class="admin-btn" id="adminBtn">
+ADMIN
+</button>
+
+</div>
+
+</nav>
+
+<header>
+
+<div class="hero">
+
+<h1>KONSTANTA</h1>
+
+<p>Сучасне кадрове агентство для роботи в Європі</p>
+
+<a href="#jobs" class="btn">
+Переглянути вакансії
+</a>
+
+</div>
+
+</header>
+
+<section class="stats">
+
+<div class="card">
+<h2>16+</h2>
+<p>років на ринку</p>
+</div>
+
+<div class="card">
+<h2>70+</h2>
+<p>постійних клієнтів</p>
+</div>
+
+<div class="card">
+<h2>1850+</h2>
+<p>працівників</p>
+</div>
+
+</section>
+
+<section class="jobs" id="jobs">
+
+<h2 class="jobs-title">Активні вакансії</h2>
+
+<div class="job-list">
+
+<div class="job">
+<img src="IMG58e69094eb359e50b3dea47f02e20de1-456x456.jpg" alt="">
+<div class="job-content">
+<h3>Водій автомийки</h3>
+<p>Вроцлав, Польща</p>
+<p class="salary">4500–6000 zl</p>
+</div>
+</div>
+
+<div class="job">
+<img src="img2.jpg" alt="">
+<div class="job-content">
+<h3>Робітник складу</h3>
+<p>Варшава, Польща</p>
+<p class="salary">5000–7200 zl</p>
+</div>
+</div>
+
+<div class="job">
+<img src="img3.jpg" alt="">
+<div class="job-content">
+<h3>Прибиральник</h3>
+<p>Краків, Польща</p>
+<p class="salary">4200–5500 zl</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews" class="jobs">
+
+<h2 class="jobs-title">Відгуки</h2>
+
+<div class="job-list">
+
+<div class="job">
+<div class="job-content">
+<h3>Олена</h3>
+<p>Дуже хороше агентство.</p>
+</div>
+</div>
+
+<div class="job">
+<div class="job-content">
+<h3>Віктор</h3>
+<p>Швидко знайшов роботу.</p>
+</div>
+</div>
+
+<div class="job">
+<div class="job-content">
+<h3>Юлія</h3>
+<p>Рекомендую всім.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="jobs">
+
+<h2 class="jobs-title">Контакти</h2>
+
+<div class="card contact-card">
+<h2>+380 99 123 45 67</h2>
+<p>Email: konstanta@gmail.com</p>
+<p>Україна • Польща</p>
+</div>
+
+</section>
+
+<footer>
+<h2>KONSTANTA</h2>
+<p>© 2026 Кадрове агентство</p>
+</footer>
+
+<!-- ФОРМА ЗАЯВКИ -->
+
+<div class="modal" id="applyModal">
+
+<div class="modal-box">
+
+<h2>Подати заявку</h2>
+
+<input type="text" id="appName" placeholder="Хто ти">
+
+<input type="number" id="appAge" placeholder="Скільки років">
+
+<input type="text" id="appJob" placeholder="Ким хочеш бути">
+
+<button id="sendApplication">
+Відправити заявку
+</button>
+
+<button id="closeApply">
+Закрити
+</button>
+
+</div>
+
+</div>
+
+<!-- АДМІНКА -->
+
+<div class="modal" id="adminModal">
+
+<div class="modal-box">
+
+<div id="loginBox">
+
+<h2>ADMIN PANEL</h2>
+
+<input
+type="password"
+id="adminPassword"
+placeholder="Пароль"
+
+>
+
+<button id="loginBtn">
+Увійти
+</button>
+
+</div>
+
+<div id="adminContent">
+
+<h2>Заявки на роботу</h2>
+
+<div id="applicationCount"></div>
+
+<div id="applicationList"></div>
+
+</div>
+
+<button id="closeAdmin">
+Закрити
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
